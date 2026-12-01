@@ -1,6 +1,6 @@
 {
   "name": "dsh-ide-mcp-console",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "IDE MCP console for DeepSeek Harness: manage every IntelliJ project MCP connection with hot switches, health probes, restarts, a shared endpoint and quick project import.",
   "type": "module",
   "main": "index.js",
