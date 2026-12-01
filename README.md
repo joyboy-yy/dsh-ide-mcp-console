@@ -54,7 +54,7 @@ not appear yet.
 dsh plugin --profile desktop add dsh-ide-mcp-console
 ```
 
-Available after the first npm release.
+Published from GitHub Actions with [npm provenance](https://www.npmjs.com/package/dsh-ide-mcp-console).
 
 ## Usage
 
