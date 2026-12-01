@@ -1,0 +1,10 @@
+# The row this bundle contributes to the composition.
+#
+# It lives here, in the bundle, rather than in the profile's own
+# cordis.patch.yml: the Plugins page switch selects the bundle in the profile's
+# `dsh.profile.bundles`, and that selection decides whether this layer loads at
+# all. The Host half then drives the `mcp-manager` row that dsh-web-app
+# composes; it does not mount a second MCP manager.
+- insert:
+    - id: ide-mcp-console
+      name: dsh-ide-mcp-console

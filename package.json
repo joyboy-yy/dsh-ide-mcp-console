@@ -1,0 +1,66 @@
+{
+  "name": "dsh-ide-mcp-console",
+  "version": "0.1.0",
+  "description": "IDE MCP console for DeepSeek Harness: manage every IntelliJ project MCP connection with hot switches, health probes, restarts, a shared endpoint and quick project import.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "mcp",
+    "mcp-client",
+    "model-context-protocol",
+    "intellij",
+    "jetbrains",
+    "ide",
+    "cordis"
+  ],
+  "author": "joyboy-yy",
+  "license": "MIT",
+  "homepage": "https://github.com/joyboy-yy/dsh-ide-mcp-console#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/joyboy-yy/dsh-ide-mcp-console.git"
+  },
+  "bugs": {
+    "url": "https://github.com/joyboy-yy/dsh-ide-mcp-console/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "dsh": ">=0.2.2-rc.5"
+  },
+  "devDependencies": {
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}

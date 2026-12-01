@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "IDE MCP console",
+    "description": "The IDE MCP entry in the sidebar: one place for every IntelliJ project MCP connection. Per-project hot switches, health probes, restarts, a one-shot shared endpoint update, project import from a workspace directory, and one-click adoption of legacy static dsh-mcp-client rows. A probe validates the MCP link only; it does not decide whether the project is open in the IDE."
+  }
+}

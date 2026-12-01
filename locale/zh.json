@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "IDE MCP 控制台",
+    "description": "左侧栏 IDE MCP 入口：统一管理 IntelliJ 项目级 MCP 连接。逐项目热开关、连接体检、重启、共享端点一键更新，可从工作区目录批量新增项目；旧的静态 dsh-mcp-client 项目行可一键接管。体检只验证 MCP 链路，不判断工程是否已在 IDE 中打开。"
+  }
+}
